@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style> 
+
+        body {
+            position: relative;
+        }
+        
+        @media(max-width: 768px) {
+            p {
+                display: none;
+            }
+        } 
+
+        @media (min-width: 769px) and (max-width: 992px) {
+            #img1 {
+                display: none;
+            }
+        } 
+        
+        @media (min-width: 993px) {
+            #img1, #para1 {
+                position: absolute;
+            }
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <img id="img1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLat8bZvhXD3ChSXyzGsFVh6qgplm1KhYPKA&s" alt=""> 
+    <p id="para1" >Lorem ipsum dolor sit, amet consectetur adipisicing elit. Omnis ex doloremque exercitationem vero sapiente optio praesentium eaque quia quod debitis cum suscipit sint placeat ducimus, modi deleniti nobis est sit?</p>
+</body>
+</html>
